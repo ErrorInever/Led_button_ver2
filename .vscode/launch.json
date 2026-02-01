@@ -4,7 +4,7 @@
         {
             "name": "STM32 Debug",
             "cwd": "${workspaceFolder}",
-            "executable": "${workspaceFolder}/build/Debug/Blink.elf",
+            "executable": "${workspaceFolder}/build/Debug/LED_Button_ver2.elf",
             "request": "launch",
             "type": "cortex-debug",
             "runToEntryPoint": "main",
